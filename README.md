@@ -1,4 +1,5 @@
 # demo-learning
+#first chage
 # Program to calculate Mean, Median and Mode
 
 data = [10, 20, 20, 30, 40, 20, 50]
